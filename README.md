@@ -31,4 +31,4 @@ The tests cover conditional sections, field validation, dates, PDF field values 
 
 ## Licenses
 
-SNTIQ code uses Apache 2.0. SNTIQ’s original documentation and editorial material use CC BY 4.0. The official form and the bundled fonts retain their own terms. [Licenses and attribution](LICENSING.md)
+The Lathe code in this repository uses Apache 2.0. Its original documentation and editorial material use CC BY 4.0. The official form and the bundled fonts retain their own terms. [Licenses and attribution](LICENSING.md)

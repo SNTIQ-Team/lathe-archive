@@ -1,6 +1,6 @@
 # Licenses
 
-SNTIQ publishes the application code and code examples under the [Apache License 2.0](LICENSE-APACHE-2.0). SNTIQ’s original documentation and editorial content use [CC BY 4.0](LICENSE-CC-BY-4.0). For attribution, credit SNTIQ Lathe, link to the repository and license, and identify changes. SNTIQ’s name and marks identify the project.
+SNTIQ publishes the Lathe code and code examples in this repository under the [Apache License 2.0](LICENSE-APACHE-2.0). The original Lathe documentation and editorial content in this repository use [CC BY 4.0](LICENSE-CC-BY-4.0). For attribution, credit SNTIQ Lathe, link to the repository and license, and identify changes. SNTIQ’s name and marks identify the project.
 
 | Included material | Source and terms |
 | --- | --- |
