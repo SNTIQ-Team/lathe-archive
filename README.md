@@ -1,6 +1,6 @@
 # SNTIQ Lathe
 
-> **Archived.** Development continues in [SNTIQ-Team/legal](https://github.com/SNTIQ-Team/legal). This repository keeps the earlier implementation under its original license and is no longer updated.
+> **Archived.** Development continues in [SNTIQ-Team/lathe](https://github.com/SNTIQ-Team/lathe). This repository keeps the earlier implementation under its original license and is no longer updated.
 
 Complete the German legal aid declaration (form ZP 1a) in your browser and download the filled PDF. [Open Lathe](https://sntiq.com/dt/lathe)
 
