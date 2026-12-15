@@ -1,5 +1,7 @@
 # SNTIQ Lathe
 
+> **Archived.** Development continues in [SNTIQ-Team/legal](https://github.com/SNTIQ-Team/legal). This repository keeps the earlier implementation under its original license and is no longer updated.
+
 Complete the German legal aid declaration (form ZP 1a) in your browser and download the filled PDF. [Open Lathe](https://sntiq.com/dt/lathe)
 
 The questionnaire covers sections A to K of the declaration of personal and financial circumstances for Prozesskostenhilfe or Verfahrenskostenhilfe. Choose German, English, Russian or Ukrainian for the questions. A live preview shows your entries in the German form. The questionnaire shows the sections that apply to your answers.
